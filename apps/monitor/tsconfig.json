@@ -1,0 +1,9 @@
+{
+  "extends": "@workspace/typescript-config/remix.json",
+  "compilerOptions": {
+    "paths": {
+      "~/*": ["./app/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "env.d.ts"]
+}

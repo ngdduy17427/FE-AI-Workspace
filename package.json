@@ -1,0 +1,39 @@
+{
+  "name": "fe-ai-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "admin": "pnpm --filter @workspace/admin dev",
+    "demo1": "pnpm --filter @workspace/demo1 dev",
+    "monitor": "pnpm --filter @workspace/monitor dev",
+    "game": "pnpm --filter @workspace/game dev",
+    "admin:build": "pnpm --filter @workspace/admin build",
+    "demo1:build": "pnpm --filter @workspace/demo1 build",
+    "monitor:build": "pnpm --filter @workspace/monitor build",
+    "game:build": "pnpm --filter @workspace/game build",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,scss,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,scss,md}\"",
+    "clean": "turbo run clean && rimraf node_modules pnpm-lock.yaml",
+    "reinstall": "pnpm clean && pnpm install",
+    "graph:index": "pnpm --filter @workspace/code-graph run index",
+    "graph:dead": "pnpm --filter @workspace/code-graph run dead",
+    "graph:cycles": "pnpm --filter @workspace/code-graph run cycles"
+  },
+  "devDependencies": {
+    "prettier": "catalog:",
+    "rimraf": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

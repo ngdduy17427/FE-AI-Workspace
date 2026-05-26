@@ -1,0 +1,26 @@
+{
+  "name": "@workspace/code-graph",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "GraphRAG code intelligence indexer for Claude Code",
+  "scripts": {
+    "index": "tsx src/index.ts index",
+    "dead": "tsx src/scripts/dead.ts",
+    "cycles": "tsx src/scripts/cycles.ts",
+    "snapshot": "tsx src/scripts/diff.ts snapshot",
+    "diff": "tsx src/scripts/diff.ts diff",
+    "impact": "tsx src/scripts/impact.ts",
+    "boundary": "tsx src/scripts/boundary.ts",
+    "search": "tsx src/scripts/search.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ts-morph": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

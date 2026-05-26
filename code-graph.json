@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "generated": "2026-05-26T11:43:59.422Z",
+    "root": "D:\\Duy\\Working\\Tera\\FE-AI-Workspace",
+    "stats": {
+      "files": 11,
+      "symbols": 2,
+      "edges": 3,
+      "packages": 18
+    }
+  },
+  "nodes": {
+    "backend/core-api/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "backend/media/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "backend/monitor/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "backend/socket/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "backend/socket/src/index.ts::io": {
+      "type": "symbol",
+      "name": "io",
+      "kind": "Function",
+      "file": "backend/socket/src/index.ts",
+      "package": null,
+      "exported": true,
+      "loc": {
+        "start": 15,
+        "end": 15
+      }
+    },
+    "backend/stream/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "packages/assets/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "packages/commons/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "packages/components/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "services/api/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 12
+    },
+    "services/api/src/index.ts::http": {
+      "type": "symbol",
+      "name": "http",
+      "kind": "Constant",
+      "file": "services/api/src/index.ts",
+      "package": null,
+      "exported": true,
+      "loc": {
+        "start": 3,
+        "end": 6
+      }
+    },
+    "services/modules/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    },
+    "services/stores/src/index.ts": {
+      "type": "file",
+      "package": null,
+      "loc": 2
+    }
+  },
+  "edges": [
+    {
+      "from": "backend/socket/src/index.ts",
+      "to": "backend/socket/src/index.ts::io",
+      "kind": "contains"
+    },
+    {
+      "from": "services/api/src/index.ts",
+      "to": "services/api/src/index.ts::http",
+      "kind": "contains"
+    },
+    {
+      "from": "services/api/src/index.ts",
+      "to": "node_modules/.pnpm/axios@1.16.1/node_modules/axios/index.d.ts",
+      "kind": "imports"
+    }
+  ]
+}

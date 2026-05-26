@@ -1,0 +1,44 @@
+{
+  "name": "@workspace/game",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remix vite:dev",
+    "build": "remix vite:build",
+    "start": "remix-serve ./build/server/index.js",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint .",
+    "clean": "rimraf build .vite"
+  },
+  "dependencies": {
+    "@remix-run/node": "catalog:",
+    "@remix-run/react": "catalog:",
+    "@remix-run/serve": "catalog:",
+    "@service/api": "workspace:*",
+    "@service/modules": "workspace:*",
+    "@service/stores": "workspace:*",
+    "@workspace/commons": "workspace:*",
+    "@workspace/components": "workspace:*",
+    "isbot": "catalog:",
+    "mobx": "catalog:",
+    "mobx-react-lite": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-hook-form": "catalog:",
+    "@hookform/resolvers": "catalog:",
+    "axios": "catalog:",
+    "socket.io-client": "catalog:"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "@workspace/eslint-config": "workspace:*",
+    "@workspace/typescript-config": "workspace:*",
+    "rimraf": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}
